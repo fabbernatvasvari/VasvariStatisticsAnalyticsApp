@@ -1,0 +1,1 @@
+{'Mi a neved? ': 'Nem tudom', 'Hogy vagy?': 'Nem tudom', '...': 'Nem tudom'}
