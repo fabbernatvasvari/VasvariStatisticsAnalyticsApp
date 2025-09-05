@@ -9,7 +9,7 @@ class Window:
     def open(self):
         self.window = tk.Tk()
         self.window.title("Native Windows Window")
-        self.window.geometry("300x200")  # WidthxHeight
+        self.window.geometry("600x400")  # WidthxHeight
 
 
     def putBaseForm(self, labelsSourceFile):
