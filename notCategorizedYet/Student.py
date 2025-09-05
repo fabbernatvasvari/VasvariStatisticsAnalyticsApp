@@ -15,13 +15,7 @@ class Student:
 
 
 
-    def saveValaszokToDB(self):
-        with open("data.txt", "w") as file:
+    def saveValaszokToDB(self, dummyDataBase):
+        with open(dummyDataBase, "w") as file:
             file.write(str(self.QAParok))
 
-
-studen = Student(0, "Gipsz jakab", 19, True)
-print(studen.id)
-print(studen.name)
-print(studen.QAParok)
-print(studen.saveValaszokToDB())
